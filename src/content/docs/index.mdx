@@ -86,7 +86,7 @@ ready ones means a browser, a dozen tabs, and a local site you daren't break.
   </Card>
   <Card title="Somebody's MR needs finishing" icon="pencil">
     A bot MR that stopped short of the `info.yml` change, or a contribution that
-    went quiet. `upkeep checkout` puts your working copy on its actual source
+    went quiet. `upkeep mr:checkout` puts your working copy on its actual source
     branch, adds the remote to push back to, and tells you the command that sends
     it.
   </Card>
@@ -121,9 +121,9 @@ to run next**:
 ```
 MODULE    ISSUE            VERSION  TITLE                    MR      PATCH  CI    LOCAL       STATUS          NEXT
 
-pathauto  3262847 review   8.x-1.x  Only update child taxo…  !12     –      –     –           needs a check   upkeep check pathauto 12 --version=10
-pathauto  3608383 RTBC     8.x-1.x  Remove forum integratio  !99     –      pass  pass 10,11  ready to merge  upkeep merge --fast-lane
-pathauto  3311669 review   8.x-1.x  Punctuation processed…   !40 +1  2 ↑    fail  fail 10     CI failed       upkeep check pathauto 40 --version=10
+pathauto  3262847 review   8.x-1.x  Only update child taxo…  !12     –      –     –           needs a check   upkeep mr:check pathauto 12 --version=10
+pathauto  3608383 RTBC     8.x-1.x  Remove forum integratio  !99     –      pass  pass 10,11  ready to merge  upkeep mr:merge --fast-lane
+pathauto  3311669 review   8.x-1.x  Punctuation processed…   !40 +1  2 ↑    fail  fail 10     CI failed       upkeep mr:check pathauto 40 --version=10
 pathauto  3597857 active   8.x-1.x  Config schema for form   –       4      –     stale 11    4 patches       upkeep patch:check pathauto 3597857
 ```
 
@@ -143,7 +143,7 @@ left to good intentions.
 
 <Aside type="tip" title="Reading needs no credential">
   git.drupalcode.org serves a public project's merge requests, refs, forks and raw
-  files anonymously, so `dashboard`, `issues`, `check` and `review` work with no
+  files anonymously, so `dashboard`, `issues`, `mr:check` and `mr:review` work with no
   token at all. A [token](/guide/gitlab-token/) is for *writing*: merging,
   commenting and publishing.
 </Aside>
@@ -158,7 +158,7 @@ left to good intentions.
   <LinkCard title="The dashboard" href="/guide/dashboard/"
     description="Everything open across every module you maintain, and what each row is telling you." />
   <LinkCard title="Work on an issue" href="/guide/issue-loop/"
-    description="issues, start and publish: the loop that begins at an issue rather than somebody else's branch." />
+    description="issues, issue:start and issue:publish: the loop that begins at an issue rather than somebody else's branch." />
   <LinkCard title="Running checks" href="/guide/checks/"
     description="The isolated flow, how it matches drupal.org CI, and the three reasons it can disagree." />
   <LinkCard title="Every command" href="/reference/commands/"
