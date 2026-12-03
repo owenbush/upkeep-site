@@ -41,7 +41,7 @@ export default defineConfig({
             { label: "Work on somebody else's MR", slug: 'guide/taking-over-an-mr' },
             { label: 'Patch contributions', slug: 'guide/patches' },
             { label: 'Running checks', slug: 'guide/checks' },
-            { label: 'Review, merge and release notes', slug: 'guide/review-and-merge' },
+            { label: 'Review, merge and release', slug: 'guide/review-and-merge' },
             { label: 'Working in an environment', slug: 'guide/environments' },
             { label: 'Fixtures', slug: 'guide/fixtures' },
             { label: 'Agents', slug: 'guide/agents' },
