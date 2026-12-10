@@ -37,6 +37,7 @@ const PAGES = [
   ['guide/taking-over-an-mr.md', 'guide/taking-over-an-mr.md'],
   ['guide/patches.md', 'guide/patches.md'],
   ['guide/checks.md', 'guide/checks.md'],
+  ['guide/reviewing-an-mr.md', 'guide/reviewing-an-mr.md'],
   ['guide/review-and-merge.md', 'guide/review-and-merge.md'],
   ['guide/environments.md', 'guide/environments.md'],
   ['guide/fixtures.md', 'guide/fixtures.md'],
